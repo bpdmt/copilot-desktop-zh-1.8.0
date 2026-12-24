@@ -24,7 +24,7 @@
 
 ## 下载与安装
 
-到本仓库 **Releases** 页面下载 `Copilot汉化包-1.8.0.zip`（内含启动器 `GitHubCopilotChinese.exe`、词典、脚本、许可与说明；仓库源码不含启动器二进制）。解压到任意目录后，二选一：
+到本仓库 **Releases** 页面下载 `Copilot-zh-1.8.0.zip`（内含启动器 `GitHubCopilotChinese.exe`、词典、脚本、许可与说明；仓库源码不含启动器二进制）。解压到任意目录后，二选一：
 
 ### 方式 A：启动器外挂（推荐先试，零侵入）
 
