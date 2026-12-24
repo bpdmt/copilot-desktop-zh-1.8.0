@@ -1,0 +1,31 @@
+# Local backups and working files
+backup/
+_work/
+dist/
+native-repatch-*/
+*.orig
+*.before
+
+# Logs and runtime data
+*.log
+untranslated-report.*
+install-state.json
+shortcut-backups/
+launcher.log
+
+# Release binaries (do not commit; attach to GitHub Releases instead)
+*.exe
+*.zip
+*.dll
+
+# Unpacked GitHub Copilot resources (proprietary, never commit)
+assets2/
+*_work/
+github.exe
+
+# OS / editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
